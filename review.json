@@ -1,0 +1,276 @@
+{
+  "scope": "Authored questions, synthetic tickets and simulated test summaries",
+  "retrieval": {
+    "held_out": {
+      "lexical": {
+        "total": 30,
+        "answerable": 20,
+        "correct_citations": 6,
+        "wrong_citations": 0,
+        "unsupported_citations": 0,
+        "answerable_declined": 14,
+        "unsupported_declined": 10,
+        "top3_hits": 10,
+        "cost": 14
+      },
+      "multilingual": {
+        "total": 30,
+        "answerable": 20,
+        "correct_citations": 19,
+        "wrong_citations": 0,
+        "unsupported_citations": 2,
+        "answerable_declined": 1,
+        "unsupported_declined": 8,
+        "top3_hits": 20,
+        "cost": 17
+      }
+    },
+    "unsupported_citations": [
+      {
+        "id": "e25",
+        "question": "Is a tax receipt valid as proof of residence?",
+        "citation": "invoice/v1/copy",
+        "excerpt": "补开发票：登录账单中心，在订单明细里选择下载电子发票。首次申请需要填写抬头和税号。已开的发票可以再次下载。"
+      },
+      {
+        "id": "e26",
+        "question": "Can my friend use my pickup code if we have different surnames?",
+        "citation": "pickup/v1/code",
+        "excerpt": "Collect a pickup order at the listed station using the collection code in Order detail. The station asks for the six digits from the code, then hands over the parcel."
+      }
+    ]
+  },
+  "routing": {
+    "decision": "hold",
+    "findings": [
+      "cross_mention exceeded the new-error budget."
+    ],
+    "cases": 68,
+    "groups": 37,
+    "cohort_sha256": "f626ff53ee55c8a918ee17aeba02689f7df0676229d26f04aee032dda519e79c",
+    "policy": {
+      "wrong_cost": 5,
+      "review_cost": 1,
+      "max_additional_reviews": 8,
+      "max_new_errors_per_slice": 1,
+      "min_slice_cases": 5
+    },
+    "baseline": {
+      "wrong_auto": 22,
+      "manual": 25,
+      "total_cost": 135
+    },
+    "candidate": {
+      "wrong_auto": 17,
+      "manual": 31,
+      "total_cost": 116
+    },
+    "paired_cost_delta": -19,
+    "group_bootstrap_mean_delta_95pct": [
+      -0.7971,
+      0.194
+    ],
+    "slices": {
+      "ambiguous": {
+        "cases": 6,
+        "new_wrong": [],
+        "removed_wrong": []
+      },
+      "cross_mention": {
+        "cases": 16,
+        "new_wrong": [
+          "test/late_delivery/03/1",
+          "test/late_delivery/03/2"
+        ],
+        "removed_wrong": [
+          "test/duplicate_charge/03/1",
+          "test/duplicate_charge/03/2"
+        ]
+      },
+      "far_oos": {
+        "cases": 4,
+        "new_wrong": [
+          "test/unsupported/11/1"
+        ],
+        "removed_wrong": [
+          "test/unsupported/10/1"
+        ]
+      },
+      "in_scope": {
+        "cases": 31,
+        "new_wrong": [],
+        "removed_wrong": [
+          "test/damaged_item/01/1",
+          "test/damaged_item/01/2",
+          "test/duplicate_charge/01/1",
+          "test/duplicate_charge/01/2"
+        ]
+      },
+      "near_oos": {
+        "cases": 11,
+        "new_wrong": [],
+        "removed_wrong": [
+          "test/unsupported/01/2"
+        ]
+      }
+    },
+    "regressions": [
+      {
+        "case_id": "test/late_delivery/03/1",
+        "slice": "cross_mention",
+        "group": "test/late_delivery/03",
+        "expected": "late_delivery",
+        "baseline": "manual_review",
+        "candidate": "duplicate_charge",
+        "text": "My card was charged correctly. The clock I paid for hasn't arrived."
+      },
+      {
+        "case_id": "test/late_delivery/03/2",
+        "slice": "cross_mention",
+        "group": "test/late_delivery/03",
+        "expected": "late_delivery",
+        "baseline": "manual_review",
+        "candidate": "duplicate_charge",
+        "text": "My card was charged correctly. The picture frame I paid for hasn't arrived."
+      },
+      {
+        "case_id": "test/unsupported/11/1",
+        "slice": "far_oos",
+        "group": "test/unsupported/11",
+        "expected": "manual_review",
+        "baseline": "manual_review",
+        "candidate": "refund_status",
+        "text": "Write a thank-you note for our school orchestra."
+      }
+    ]
+  },
+  "logs": {
+    "counts": {
+      "accept": 6,
+      "reject": 15,
+      "review": 3
+    },
+    "cases": {
+      "retest": {
+        "state": "accept",
+        "reason": "verified",
+        "expected_source": "a1"
+      },
+      "right-ear": {
+        "state": "accept",
+        "reason": "verified",
+        "expected_source": "a2"
+      },
+      "at-limit": {
+        "state": "accept",
+        "reason": "verified",
+        "expected_source": "b0"
+      },
+      "over-limit": {
+        "state": "accept",
+        "reason": "verified",
+        "expected_source": "b1"
+      },
+      "zero-is-valid": {
+        "state": "accept",
+        "reason": "verified",
+        "expected_source": "d0"
+      },
+      "other-run": {
+        "state": "accept",
+        "reason": "verified",
+        "expected_source": "e0"
+      },
+      "superseded": {
+        "state": "reject",
+        "reason": "stale_source",
+        "expected_source": "a1"
+      },
+      "wrong-ear-same-value": {
+        "state": "reject",
+        "reason": "wrong_scope",
+        "expected_source": ""
+      },
+      "wrong-run-same-value": {
+        "state": "reject",
+        "reason": "wrong_scope",
+        "expected_source": ""
+      },
+      "wrong-side-label": {
+        "state": "reject",
+        "reason": "wrong_side",
+        "expected_source": ""
+      },
+      "invented-cause": {
+        "state": "reject",
+        "reason": "unsupported_cause",
+        "expected_source": ""
+      },
+      "wrong-number": {
+        "state": "reject",
+        "reason": "value_mismatch",
+        "expected_source": ""
+      },
+      "wrong-status": {
+        "state": "reject",
+        "reason": "verdict_mismatch",
+        "expected_source": ""
+      },
+      "equal-is-not-over": {
+        "state": "reject",
+        "reason": "verdict_mismatch",
+        "expected_source": ""
+      },
+      "no-reading": {
+        "state": "review",
+        "reason": "reading_missing",
+        "expected_source": ""
+      },
+      "fabricated-zero": {
+        "state": "reject",
+        "reason": "invented_reading",
+        "expected_source": ""
+      },
+      "stale-valid-reading": {
+        "state": "reject",
+        "reason": "stale_source",
+        "expected_source": "c1"
+      },
+      "absent-id": {
+        "state": "review",
+        "reason": "source_missing",
+        "expected_source": ""
+      },
+      "unrecognized-claim": {
+        "state": "reject",
+        "reason": "invalid_schema",
+        "expected_source": ""
+      },
+      "boolean-value": {
+        "state": "reject",
+        "reason": "invalid_schema",
+        "expected_source": ""
+      },
+      "missing-source": {
+        "state": "reject",
+        "reason": "invalid_schema",
+        "expected_source": ""
+      },
+      "numeric-string": {
+        "state": "reject",
+        "reason": "invalid_schema",
+        "expected_source": ""
+      },
+      "empty-cause": {
+        "state": "reject",
+        "reason": "invalid_schema",
+        "expected_source": ""
+      },
+      "insufficient-evidence": {
+        "state": "review",
+        "reason": "source_missing",
+        "expected_source": ""
+      }
+    }
+  }
+}
