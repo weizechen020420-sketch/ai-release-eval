@@ -1,25 +1,40 @@
-# AI release evaluation
+# Agent tool calls and AI release evaluation
 
-**Would you ship a ticket classifier that makes five fewer mistakes?** I would hold this version. Two customers who said they were charged correctly now go to the duplicate-charge queue. Both are asking about a late delivery.
+**An assistant reports 9 mA for the right ear. Why reject the answer?** The previous request was about the left ear. Both readings are 9 mA, but the second answer still cites the left record, `a1`. The tool returned `a2`. An answer-only comparison would pass both turns.
 
-[Read the two-page review in English or Chinese](Review.pdf) · [Inspect the failing cases](Results.md) · [Check a structured log summary](log-cases.json)
+[Read the bilingual brief](Review.pdf) · [Inspect the failing cases](Results.md) · [Open the raw traces](trace-cases.json)
 
-All examples run offline with the Python standard library. The support requests, manuals and device readings are synthetic. The checks measure behavior on these fixtures only.
+**Try the [interactive demo](Demo.html).** Download the HTML file and open it locally. Switch between Chinese and English, step through a timeout and retry, or change the routing limit from one to two new errors. The demo uses saved cases and recomputes decisions in your browser. It needs no account, package installation or network.
 
-## Reproduce the decision
+The Python checks run offline with the Python standard library (3.10+). Requests, tool calls, manuals and device readings are synthetic.
 
-From the repository root, with Python 3.10 or later, run the following commands.
+## Reproduce the checks
 
 ```sh
-python3 -m unittest discover -v
-python3 evaluate.py --check
+python3 verify.py > local-review.md
+diff -u Results.md local-review.md
 ```
 
-The first command runs 40 tests. The second rebuilds [review.json](review.json) in memory and compares it with the saved report. A successful reproduction prints **HOLD** and exits 0. Add the flag `--enforce` to exit 1 when the routing policy blocks release. A mismatched snapshot exits 2. The other two experiments are diagnostics and do not change that release decision.
+The verifier runs 50 tests and checks the routing, retrieval, summary, calibration and trace snapshots. The report should match [Results.md](Results.md). A reproducible experiment can still reject a release.
 
-To run the suite and publish a Markdown table to standard output in one step, use `python3 verify.py > local-review.md`. Compare that file with [the saved review](Results.md).
+## 1. Multi-turn tool calls
 
-## 1. Ticket routing
+[The evaluator](trace_eval.py) replays 12 scripted traces with 18 turns and 20 calls against [source events](log-cases.json). It checks tool selection, run and ear arguments, recorded results, timeout handling, source IDs and the threshold decision. A reading equal to the limit passes. Missing readings require review.
+
+Six control traces pass. Six contain distinct, deliberate faults. [The report](trace-results.json) identifies the first failing turn in each one. These fixtures test the checker itself. They cannot estimate a live model’s failure rate.
+
+| Command | Expected behavior on the supplied examples |
+| --- | --- |
+| `python3 trace_eval.py --check` | Exit 0 when the six controls and six fault cases match the snapshot. |
+| `python3 trace_eval.py --check --enforce` | Exit 1 because six traces contain deliberate faults. |
+| `python3 evaluate.py --check` | Print HOLD and exit 0 when the saved routing review is reproduced. |
+| `python3 evaluate.py --check --enforce` | Exit 1 because the candidate fails the routing policy. |
+
+A snapshot mismatch exits 2. For continuous integration, use the two reproduction commands above as the test step. Reserve `--enforce` for a separate release decision on candidate data. This repository runs locally by default.
+
+## 2. Ticket routing
+
+**Would you ship a classifier that makes five fewer mistakes?** I would hold this version. Two variants of a delivery complaint now go to the duplicate-charge queue. Both explicitly say the charge was correct.
 
 I trained two centroid classifiers on 92 tickets across eight intents. The first uses TF-IDF word features. The second mixes the word score with a 35% character-trigram score. Both can abstain. I chose score and margin thresholds on 62 validation tickets, then compared decisions on 68 held-out tickets from 37 scenario groups.
 
@@ -32,9 +47,18 @@ I trained two centroid classifiers on 92 tickets across eight intents. The first
 
 For this release decision, an incorrect route costs five points and a manual review costs one. At those weights the hybrid saves 19 points. It also automates one fewer ticket correctly. The 95% interval for the mean cost change spans -0.80 to +0.19 points per ticket after 2,000 resamples of scenario groups. The sign remains uncertain.
 
+**Where did the five fewer errors go?** Eight old errors became manual reviews. Three former reviews became errors, and one correct automatic route moved to review. None of the eight old mistakes became a correct automatic route. Each model uses its own calibrated thresholds, so this comparison measures two routing policies, not the effect of trigrams alone.
+
 **Why hold?** A category of at least five tickets may introduce at most one new misroute, even when it fixes others. The 16 tickets that mention more than one issue contain two new mistakes and two removed mistakes. Counting only net errors hides the regression. The two new mistakes are variants of one scenario, so I would collect fresh paraphrases before adjusting the threshold. A third new error falls in a four-ticket category below the size cutoff.
 
-See the [paired release policy](release_review.py) and the [model comparison](benchmark-results.json). During threshold selection only, an unsupported automatic route costs eight points, a wrong in-scope route five and a review one. These separate objectives explain why the benchmark and release costs differ.
+See the [paired release policy](release_review.py) and the [model comparison](benchmark-results.json). The two reports use different reference models and weights.
+
+| Report | Comparator and cost | Scenario-group resamples |
+| --- | --- | ---: |
+| Benchmark | Each gated model vs forced word routing. An unsupported route costs 8 points, a wrong in-scope route 5 and a review 1. Calibration and test scoring use the same weights. | 400 |
+| Release review | Hybrid vs word, both allowed to abstain. Any misroute costs 5 and a review 1. | 2,000 |
+
+The benchmark interval measures savings relative to forced routing. The release interval measures candidate cost minus baseline cost. Only the latter informs this review.
 
 ```sh
 python3 benchmark.py --output scores.json --decisions-csv pairs.csv
@@ -44,7 +68,7 @@ python3 release_review.py pairs.csv --max-new-errors-per-slice 2 --enforce
 
 The last command varies a single limit for sensitivity analysis. The verdict changes to PASS without improving the model.
 
-## 2. Evidence for bilingual support answers
+## 3. Evidence for bilingual support answers
 
 [The retriever](retrieval.py) selects the effective manual revision for the query date, then checks the reader's role before ranking. An older public paragraph cannot reappear after the revision becomes staff-only. I calibrated the acceptance thresholds on 52 questions and evaluated a separate 30.
 
@@ -63,7 +87,24 @@ python3 retrieval.py --query "账单中心还能再打印已经开的发票吗"
 
 [See the test questions](procedures.py) and [per-question citations](retrieval-results.json).
 
-## 3. Check a fault summary against its source
+### Would a stricter threshold prevent both false citations?
+
+The original calibration set contains 35 answerable and 17 unsupported questions. All 52 decisions were correct, even at zero score and margin thresholds. The tie-break favors those lower thresholds. A passage still needs positive overlap and must pass a topic or term check. Matching a topic alone can admit passages that do not answer the question.
+
+For a diagnostic follow-up I added eight unsupported, same-topic questions to calibration only. I fitted a second threshold with the same selection rule, then replayed the original 30 questions. They had already been inspected. This is a sensitivity check, not a fresh blind test. A separate 12-question exercise pairs an answerable question with a plausible unsupported follow-up for each of six topics.
+
+| On the original 30 questions | Token overlap | BM25, original 52 | BM25, expanded 60 |
+| --- | ---: | ---: | ---: |
+| Correct citations out of 20 | 6 | 19 | 12 |
+| Missed citations out of 20 | 14 | 1 | 8 |
+| Citations without support out of 10 | 0 | 2 | 1 |
+| Penalty points | 14 | 17 | 16 |
+
+A missed citation costs 1 point, an incorrect source on an answerable question costs 5 and a citation on an unsupported question costs 8. The higher threshold (7.9848, rounded) dropped the invoice error e25, kept the pickup error e26 and lost seven good citations. In the six new pairs, both settings answered all six supported questions but cited sources for five and four of the six unsupported ones, respectively. Raising a relevance threshold cannot by itself establish that a passage supports the requested claim.
+
+Run `python3 sensitivity.py` to reproduce the [per-question diagnostic](sensitivity.json). The [paired questions and calibration recipe](sensitivity.py) are separate from the original fixtures. The one-command review also checks this snapshot.
+
+## 4. Check a fault summary against its source
 
 [The verifier](logcheck.py) checks structured JSON against the latest measurement for the requested run and earbud. The request fixes the run and side independently of the proposed summary. Sequence numbers come from the test fixture. A current at the limit passes. Each reading carries its own limit.
 

@@ -4,18 +4,28 @@ import os
 import subprocess
 import sys
 
+import trace_eval
 from evaluate import compare
+from sensitivity import experiment
 from logcheck import load
 
 
 ROOT = Path(__file__).resolve().parent
 
 
-def render(result):
+def render(result, diagnostic, traces):
     gate = result["routing"]
     before, after = gate["baseline"], gate["candidate"]
     table = [
-        "# Routing decision: " + gate["decision"].upper(),
+        "# Agent tool calls and release review", "",
+        "## Replay of synthetic traces", "",
+        "The turn number marks the first error, or the last turn checked on a passing trace.", "",
+        "| Trace | Check | Turn | Reason |", "| --- | --- | ---: | --- |",
+    ]
+    for name, item in traces["cases"].items():
+        table.append(f'| {name} | {item["status"]} | {item["turn"]} | {item["reason"]} |')
+    table += ["", "[See the calls and final answers](trace-cases.json)", "",
+        "## Routing decision: " + gate["decision"].upper(),
         "",
         f'{gate["cases"]} synthetic tickets across {gate["groups"]} scenario groups.',
         "",
@@ -45,6 +55,17 @@ def render(result):
     for item in result["retrieval"]["unsupported_citations"]:
         table.extend(["", "**{id}** — {question}".format(**item), "",
                       "> {excerpt} ({citation})".format(**item)])
+    table.extend(["", "## Citation threshold replay", "",
+                  "These 30 cases were inspected before this sensitivity check.", "",
+                  "| Calibration size | Score threshold | Correct / 20 | Unsupported / 10 | Penalty | Challenge errors / 6 unsupported |",
+                  "| ---: | ---: | ---: | ---: | ---: | ---: |"])
+    for recipe in diagnostic["recipes"].values():
+        m = recipe["original"]["metrics"]
+        other = recipe["challenge"]["metrics"]
+        table.append(f'| {recipe["calibration"]["total"]} | {recipe["gate"]["score"]:.4f} | '
+                     f'{m["correct_citations"]} | {m["unsupported_citations"]} | {m["cost"]} | '
+                     f'{other["unsupported_citations"]} |')
+    table.extend(["", "See [sensitivity.json](sensitivity.json) for individual cases."])
     table += ["", "## Structured summary verification", "",
               "| Case | Outcome | Reason | Expected event if known |", "| --- | --- | --- | --- |"]
     for name, r in result["logs"]["cases"].items():
@@ -65,7 +86,15 @@ def main():
     if result != load(ROOT / "review.json"):
         print("Snapshot mismatch. Inspect python3 evaluate.py before updating.", file=sys.stderr)
         return 2
-    print(render(result))
+    diagnostic = experiment()
+    if diagnostic != load(ROOT / "sensitivity.json"):
+        print("Diagnostic mismatch. Inspect python3 sensitivity.py.", file=sys.stderr)
+        return 2
+    traces = trace_eval.evaluate()
+    if traces != load(ROOT / "trace-results.json"):
+        print("Trace mismatch. Inspect python3 trace_eval.py.", file=sys.stderr)
+        return 2
+    print(render(result, diagnostic, traces))
     return 0
 
 

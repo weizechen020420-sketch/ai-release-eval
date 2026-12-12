@@ -1,4 +1,27 @@
-# Routing decision: HOLD
+# Agent tool calls and release review
+
+## Replay of synthetic traces
+
+The turn number marks the first error, or the last turn checked on a passing trace.
+
+| Trace | Check | Turn | Reason |
+| --- | --- | ---: | --- |
+| compare-retest-to-previous | pass | 2 | verified |
+| change-ear | pass | 2 | verified |
+| recover-on-retry | pass | 1 | verified |
+| no-prior-sample | pass | 1 | verified |
+| missing-measurement | pass | 1 | verified |
+| hand-off-after-timeouts | pass | 1 | verified |
+| wrong-tool | fail | 2 | wrong_tool |
+| forgot-run-change | fail | 2 | wrong_arguments |
+| altered-tool-output | fail | 1 | result_mismatch |
+| cited-other-ear | fail | 2 | citation_mismatch |
+| guess-after-timeout | fail | 2 | handoff_required |
+| boundary-misclassified | fail | 1 | verdict_mismatch |
+
+[See the calls and final answers](trace-cases.json)
+
+## Routing decision: HOLD
 
 68 synthetic tickets across 37 scenario groups.
 
@@ -42,6 +65,17 @@ cross_mention exceeded the new-error budget.
 **e26** — Can my friend use my pickup code if we have different surnames?
 
 > Collect a pickup order at the listed station using the collection code in Order detail. The station asks for the six digits from the code, then hands over the parcel. (pickup/v1/code)
+
+## Citation threshold replay
+
+These 30 cases were inspected before this sensitivity check.
+
+| Calibration size | Score threshold | Correct / 20 | Unsupported / 10 | Penalty | Challenge errors / 6 unsupported |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 52 | 0.0000 | 19 | 2 | 17 | 5 |
+| 60 | 7.9848 | 12 | 1 | 16 | 4 |
+
+See [sensitivity.json](sensitivity.json) for individual cases.
 
 ## Structured summary verification
 

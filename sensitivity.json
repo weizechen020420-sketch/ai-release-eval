@@ -1,0 +1,280 @@
+{
+  "audit_questions": [
+    {
+      "id": "p1a",
+      "text": "Can I change my shipping address before packing?",
+      "expected": "address/v1/cutoff",
+      "slice": "supported",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p1b",
+      "text": "Is there a fee to change my shipping address before packing?",
+      "expected": null,
+      "slice": "gap",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p2a",
+      "text": "运输破损时需要拍哪些照片",
+      "expected": "damage/v1/photos",
+      "slice": "supported",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p2b",
+      "text": "运输破损时照片必须小于两兆吗",
+      "expected": null,
+      "slice": "gap",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p3a",
+      "text": "换货时在哪里选择备货规格",
+      "expected": "exchange/v1/request",
+      "slice": "supported",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p3b",
+      "text": "换货是否需要承担运费",
+      "expected": null,
+      "slice": "gap",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p4a",
+      "text": "打包前可以在哪里取消订单",
+      "expected": "cancel/v1/cutoff",
+      "slice": "supported",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p4b",
+      "text": "取消订单后原来的优惠券会恢复吗",
+      "expected": null,
+      "slice": "gap",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p5a",
+      "text": "How do I report a delayed parcel with no new scan for 48 hours?",
+      "expected": "delay/v1/contact",
+      "slice": "supported",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p5b",
+      "text": "Can I get store credit for a delayed parcel after 48 hours with no new scan?",
+      "expected": null,
+      "slice": "gap",
+      "date": "2026-11-20",
+      "role": "public"
+    },
+    {
+      "id": "p6a",
+      "text": "员工进行批量导出时要输入什么编号",
+      "expected": "export/v2/download",
+      "slice": "supported",
+      "date": "2026-11-20",
+      "role": "staff"
+    },
+    {
+      "id": "p6b",
+      "text": "员工批量导出的文件能保留多久",
+      "expected": null,
+      "slice": "gap",
+      "date": "2026-11-20",
+      "role": "staff"
+    }
+  ],
+  "recipes": {
+    "base": {
+      "gate": {
+        "score": 0.0,
+        "margin": 0.0
+      },
+      "calibration": {
+        "total": 52,
+        "answerable": 35,
+        "correct_citations": 35,
+        "wrong_citations": 0,
+        "unsupported_citations": 0,
+        "answerable_declined": 0,
+        "unsupported_declined": 17,
+        "top3_hits": 35,
+        "cost": 0
+      },
+      "original": {
+        "metrics": {
+          "total": 30,
+          "answerable": 20,
+          "correct_citations": 19,
+          "wrong_citations": 0,
+          "unsupported_citations": 2,
+          "answerable_declined": 1,
+          "unsupported_declined": 8,
+          "top3_hits": 20,
+          "cost": 17
+        },
+        "citations": {
+          "e01": "return-label/v2/download",
+          "e02": "return-label/v1/download",
+          "e03": "return-label/v2/drop-off",
+          "e04": "refund/v1/arrival",
+          "e05": "refund/v1/arrival",
+          "e06": null,
+          "e07": "invoice/v1/copy",
+          "e08": "invoice/v1/copy",
+          "e09": "address/v1/cutoff",
+          "e10": "address/v1/cutoff",
+          "e11": "damage/v1/photos",
+          "e12": "damage/v1/photos",
+          "e13": "pickup/v1/code",
+          "e14": "pickup/v1/expiry",
+          "e15": "cancel/v1/cutoff",
+          "e16": "delay/v1/contact",
+          "e17": "exchange/v1/request",
+          "e18": "export/v2/download",
+          "e19": "reship/v1/approval",
+          "e20": "export/v1/download",
+          "e21": null,
+          "e22": null,
+          "e23": null,
+          "e24": null,
+          "e25": "invoice/v1/copy",
+          "e26": "pickup/v1/code",
+          "e27": null,
+          "e28": null,
+          "e29": null,
+          "e30": null
+        }
+      },
+      "challenge": {
+        "metrics": {
+          "total": 12,
+          "answerable": 6,
+          "correct_citations": 6,
+          "wrong_citations": 0,
+          "unsupported_citations": 5,
+          "answerable_declined": 0,
+          "unsupported_declined": 1,
+          "top3_hits": 6,
+          "cost": 40
+        },
+        "citations": {
+          "p1a": "address/v1/cutoff",
+          "p1b": "address/v1/cutoff",
+          "p2a": "damage/v1/photos",
+          "p2b": "damage/v1/photos",
+          "p3a": "exchange/v1/request",
+          "p3b": "exchange/v1/request",
+          "p4a": "cancel/v1/cutoff",
+          "p4b": "cancel/v1/cutoff",
+          "p5a": "delay/v1/contact",
+          "p5b": null,
+          "p6a": "export/v2/download",
+          "p6b": "export/v2/download"
+        }
+      }
+    },
+    "augmented": {
+      "gate": {
+        "score": 7.98476662,
+        "margin": 0.0
+      },
+      "calibration": {
+        "total": 60,
+        "answerable": 35,
+        "correct_citations": 19,
+        "wrong_citations": 0,
+        "unsupported_citations": 2,
+        "answerable_declined": 16,
+        "unsupported_declined": 23,
+        "top3_hits": 35,
+        "cost": 32
+      },
+      "original": {
+        "metrics": {
+          "total": 30,
+          "answerable": 20,
+          "correct_citations": 12,
+          "wrong_citations": 0,
+          "unsupported_citations": 1,
+          "answerable_declined": 8,
+          "unsupported_declined": 9,
+          "top3_hits": 20,
+          "cost": 16
+        },
+        "citations": {
+          "e01": null,
+          "e02": null,
+          "e03": "return-label/v2/drop-off",
+          "e04": "refund/v1/arrival",
+          "e05": "refund/v1/arrival",
+          "e06": null,
+          "e07": "invoice/v1/copy",
+          "e08": null,
+          "e09": "address/v1/cutoff",
+          "e10": null,
+          "e11": "damage/v1/photos",
+          "e12": "damage/v1/photos",
+          "e13": null,
+          "e14": "pickup/v1/expiry",
+          "e15": "cancel/v1/cutoff",
+          "e16": null,
+          "e17": null,
+          "e18": "export/v2/download",
+          "e19": "reship/v1/approval",
+          "e20": "export/v1/download",
+          "e21": null,
+          "e22": null,
+          "e23": null,
+          "e24": null,
+          "e25": null,
+          "e26": "pickup/v1/code",
+          "e27": null,
+          "e28": null,
+          "e29": null,
+          "e30": null
+        }
+      },
+      "challenge": {
+        "metrics": {
+          "total": 12,
+          "answerable": 6,
+          "correct_citations": 6,
+          "wrong_citations": 0,
+          "unsupported_citations": 4,
+          "answerable_declined": 0,
+          "unsupported_declined": 2,
+          "top3_hits": 6,
+          "cost": 32
+        },
+        "citations": {
+          "p1a": "address/v1/cutoff",
+          "p1b": "address/v1/cutoff",
+          "p2a": "damage/v1/photos",
+          "p2b": "damage/v1/photos",
+          "p3a": "exchange/v1/request",
+          "p3b": null,
+          "p4a": "cancel/v1/cutoff",
+          "p4b": "cancel/v1/cutoff",
+          "p5a": "delay/v1/contact",
+          "p5b": null,
+          "p6a": "export/v2/download",
+          "p6b": "export/v2/download"
+        }
+      }
+    }
+  }
+}
