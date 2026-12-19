@@ -15,7 +15,7 @@ python3 verify.py > local-review.md
 diff -u Results.md local-review.md
 ```
 
-The verifier runs 56 tests and checks the routing, retrieval, summary, calibration and trace snapshots. The report should match [Results.md](Results.md). A reproducible experiment can still reject a release.
+The verifier runs 68 tests and checks the routing, [review capacity](#how-many-reviews-will-fit), retrieval, summary, calibration and trace snapshots. The report should match [Results.md](Results.md). A reproducible experiment can still reject a release.
 
 ## 1. Multi-turn tool calls
 
@@ -81,6 +81,33 @@ The last command varies a single limit for sensitivity analysis. The verdict cha
 The six extra manual reviews cost six points. Five fewer wrong routes save 25 points. The resulting 19-point saving depends on the chosen costs.
 
 The [audit tests](test_routing_audit.py) keep all 68 decisions fixed while varying two limits. Only two of the nine combinations pass. Both allow two new errors per eligible category and at least six extra reviews. The default allows eight extra reviews and one new error, so the decision remains **HOLD**. These alternative budgets illustrate policy sensitivity. They provide no fresh evidence of model quality.
+
+### How many reviews will fit?
+
+**The hybrid used all 27 review slots on validation. On test it needed 31 slots when only 30 were available.** The original benchmark requires at least 55% automatic coverage on validation. This leaves 45% for review, rounded down to whole tickets for each split.
+
+![Risk against automatic coverage, with the word model using 25 of 30 review slots and the hybrid using 31](capacity.svg)
+
+| Policy | Validation reviews / slots | Test reviews / slots | Test coverage | Errors / automatic routes | Cost points |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Word | 26 / 27 | 25 / 30 | 63.2% | 22 / 43 (51.2%) | 153 |
+| Hybrid | 27 / 27 | 31 / 30 | 54.4% | 17 / 37 (45.9%) | 131 |
+
+Coverage counts automatic routes across all 68 test tickets. Risk counts mistakes among automatic routes only. When every ticket goes to a person, risk is undefined and the JSON returns `null`. This experiment uses the benchmark weights above. The hybrid's 131 points come from 12 wrong in-scope routes × 5, five unsupported routes × 8 and 31 manual reviews × 1.
+
+[Rebuild the analysis](capacity.py) from the [authored tickets](benchmark_data.py) or inspect [all 252 settings](capacity.json). For each model, 21 budgets in five percentage point increments are crossed with six review prices (0, 1, 2, 3, 5 and 8 points). The chart shows distinct outcomes at one point per review. Several budgets can yield the same decision.
+
+```sh
+python3 capacity.py
+python3 capacity.py --cap 45 --price 3 --ids --json
+python3 capacity.py --all --json > capacity.json
+python3 capacity.py --svg > capacity.svg
+python3 capacity.py --check
+```
+
+Training uses the original 92 examples. For each budget and price, the script minimizes validation cost over the similarity and margin grid, including an option to review every ticket. Ties favor fewer unsupported routes, then more automation, then lower thresholds. The script flags infeasible budgets and freezes both policies before scoring test tickets. Excess reviews stay in the queue and count toward cost.
+
+At a 50% budget and one point per review, the hybrid sends 44 tickets to 34 slots. Raising the review price to three points at the original 45% budget changes the selected thresholds and sends 28 tickets to 30 slots, with 20 errors in 40 automatic routes. These are sensitivity checks on the same synthetic cases. They cannot establish a staffing forecast or justify choosing thresholds from the test results. The release decision remains **HOLD**.
 
 ## 3. Evidence for bilingual support answers
 

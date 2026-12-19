@@ -97,7 +97,7 @@ function draw(){
  html('tabs',[[3,tr('01  Agent 轨迹','01  Agent traces')],[1,tr('02  双语检索','02  Retrieval')],[0,tr('03  工单分流','03  Routing')],[2,tr('04  故障摘要','04  Log checks')]].map(([i,s])=>'<button aria-pressed="'+(i===tab)+'" data-tab="'+i+'">'+s+'</button>').join(''));
  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=+b.dataset.tab;draw()});[route,retr,logview,traceview][tab]();right();
  $('caption').textContent=tr('自编问题与模拟数据。页面内置逐例评测结果，调整规则会在本地重新计算发布结论。','Authored examples and synthetic records. The browser recomputes the release decision using stored predictions.');
- $('foot').textContent=tr('4 组实验 · 56 项自动化测试','4 experiments · 56 automated tests');
+ $('foot').textContent=tr('4 组实验 · 68 项自动化测试','4 experiments · 68 automated tests');
 }
 $('lang').onclick=()=>{en=!en;draw()};draw();
 </script></html>

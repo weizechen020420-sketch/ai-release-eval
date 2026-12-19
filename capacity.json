@@ -1,0 +1,8328 @@
+{
+  "data": "authored support tickets",
+  "sizes": {
+    "train": 92,
+    "validation": 62,
+    "test": 68
+  },
+  "wrong_cost": 5,
+  "unsupported_cost": 8,
+  "points": [
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 139
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 204
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 113
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 238
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.14248093,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 7,
+        "unsupported": 11,
+        "review": 9,
+        "routed": 53,
+        "coverage": 0.854839,
+        "risk": 0.339623,
+        "cost": 123
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 10,
+        "review": 13,
+        "routed": 55,
+        "coverage": 0.808824,
+        "risk": 0.545455,
+        "cost": 180
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 113
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 238
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 11,
+        "routed": 51,
+        "coverage": 0.822581,
+        "risk": 0.313725,
+        "cost": 113
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 204
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 38,
+        "wrong": 2,
+        "unsupported": 10,
+        "review": 12,
+        "routed": 50,
+        "coverage": 0.806452,
+        "risk": 0.24,
+        "cost": 90
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 12,
+        "review": 17,
+        "routed": 51,
+        "coverage": 0.75,
+        "risk": 0.568627,
+        "cost": 181
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.1803708,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 33,
+        "wrong": 5,
+        "unsupported": 10,
+        "review": 14,
+        "routed": 48,
+        "coverage": 0.774194,
+        "risk": 0.3125,
+        "cost": 105
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 18,
+        "unsupported": 8,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.530612,
+        "cost": 154
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 36,
+        "wrong": 2,
+        "unsupported": 9,
+        "review": 15,
+        "routed": 47,
+        "coverage": 0.758065,
+        "risk": 0.234043,
+        "cost": 82
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 10,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.55102,
+        "cost": 165
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 6,
+        "unsupported": 6,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.272727,
+        "cost": 78
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 10,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.571429,
+        "cost": 170
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 36,
+        "wrong": 0,
+        "unsupported": 8,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.181818,
+        "cost": 64
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 10,
+        "review": 23,
+        "routed": 45,
+        "coverage": 0.661765,
+        "risk": 0.533333,
+        "cost": 150
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 4,
+        "unsupported": 6,
+        "review": 20,
+        "routed": 42,
+        "coverage": 0.677419,
+        "risk": 0.238095,
+        "cost": 68
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 8,
+        "review": 21,
+        "routed": 47,
+        "coverage": 0.691176,
+        "risk": 0.553191,
+        "cost": 154
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.20297788,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 0,
+        "unsupported": 6,
+        "review": 21,
+        "routed": 41,
+        "coverage": 0.66129,
+        "risk": 0.146341,
+        "cost": 48
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 118
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 3,
+        "unsupported": 5,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.210526,
+        "cost": 55
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 128
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 34,
+        "wrong": 0,
+        "unsupported": 4,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.105263,
+        "cost": 32
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 28,
+        "routed": 40,
+        "coverage": 0.588235,
+        "risk": 0.5,
+        "cost": 118
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0328541
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 4,
+        "review": 26,
+        "routed": 36,
+        "coverage": 0.580645,
+        "risk": 0.166667,
+        "cost": 42
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 128
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.04570746
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 0,
+        "unsupported": 3,
+        "review": 27,
+        "routed": 35,
+        "coverage": 0.564516,
+        "risk": 0.085714,
+        "cost": 24
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 12,
+        "unsupported": 5,
+        "review": 31,
+        "routed": 37,
+        "coverage": 0.544118,
+        "risk": 0.459459,
+        "cost": 100
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 10
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 112
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.07845133
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 0,
+        "unsupported": 2,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 16
+      },
+      "test": {
+        "correct": 18,
+        "wrong": 6,
+        "unsupported": 0,
+        "review": 44,
+        "routed": 24,
+        "coverage": 0.352941,
+        "risk": 0.25,
+        "cost": 30
+      },
+      "excess_reviews": 10
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 5
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 0,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 78
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 0,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 0
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 56
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 144
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 214
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 119
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 245
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.14248093,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 7,
+        "unsupported": 11,
+        "review": 9,
+        "routed": 53,
+        "coverage": 0.854839,
+        "risk": 0.339623,
+        "cost": 132
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 10,
+        "review": 13,
+        "routed": 55,
+        "coverage": 0.808824,
+        "risk": 0.545455,
+        "cost": 193
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 119
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 245
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 11,
+        "routed": 51,
+        "coverage": 0.822581,
+        "risk": 0.313725,
+        "cost": 124
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 214
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 38,
+        "wrong": 2,
+        "unsupported": 10,
+        "review": 12,
+        "routed": 50,
+        "coverage": 0.806452,
+        "risk": 0.24,
+        "cost": 102
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 12,
+        "review": 17,
+        "routed": 51,
+        "coverage": 0.75,
+        "risk": 0.568627,
+        "cost": 198
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.1803708,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 33,
+        "wrong": 5,
+        "unsupported": 10,
+        "review": 14,
+        "routed": 48,
+        "coverage": 0.774194,
+        "risk": 0.3125,
+        "cost": 119
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 18,
+        "unsupported": 8,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.530612,
+        "cost": 173
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 36,
+        "wrong": 2,
+        "unsupported": 9,
+        "review": 15,
+        "routed": 47,
+        "coverage": 0.758065,
+        "risk": 0.234043,
+        "cost": 97
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 10,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.55102,
+        "cost": 184
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 6,
+        "unsupported": 6,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.272727,
+        "cost": 96
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 10,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.571429,
+        "cost": 189
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 36,
+        "wrong": 0,
+        "unsupported": 8,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.181818,
+        "cost": 82
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 10,
+        "review": 23,
+        "routed": 45,
+        "coverage": 0.661765,
+        "risk": 0.533333,
+        "cost": 173
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 4,
+        "unsupported": 6,
+        "review": 20,
+        "routed": 42,
+        "coverage": 0.677419,
+        "risk": 0.238095,
+        "cost": 88
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 8,
+        "review": 21,
+        "routed": 47,
+        "coverage": 0.691176,
+        "risk": 0.553191,
+        "cost": 175
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.20297788,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 0,
+        "unsupported": 6,
+        "review": 21,
+        "routed": 41,
+        "coverage": 0.66129,
+        "risk": 0.146341,
+        "cost": 69
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 145
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 3,
+        "unsupported": 5,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.210526,
+        "cost": 79
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 153
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 34,
+        "wrong": 0,
+        "unsupported": 4,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.105263,
+        "cost": 56
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 28,
+        "routed": 40,
+        "coverage": 0.588235,
+        "risk": 0.5,
+        "cost": 146
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0328541
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 4,
+        "review": 26,
+        "routed": 36,
+        "coverage": 0.580645,
+        "risk": 0.166667,
+        "cost": 68
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 153
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.04570746
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 0,
+        "unsupported": 3,
+        "review": 27,
+        "routed": 35,
+        "coverage": 0.564516,
+        "risk": 0.085714,
+        "cost": 51
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 12,
+        "unsupported": 5,
+        "review": 31,
+        "routed": 37,
+        "coverage": 0.544118,
+        "risk": 0.459459,
+        "cost": 131
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 40
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 139
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.07845133
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 0,
+        "unsupported": 2,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 46
+      },
+      "test": {
+        "correct": 18,
+        "wrong": 6,
+        "unsupported": 0,
+        "review": 44,
+        "routed": 24,
+        "coverage": 0.352941,
+        "risk": 0.25,
+        "cost": 74
+      },
+      "excess_reviews": 10
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 5
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 1,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 33
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 110
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 1,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 34
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 98
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 149
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 224
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 125
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 252
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.14248093,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 7,
+        "unsupported": 11,
+        "review": 9,
+        "routed": 53,
+        "coverage": 0.854839,
+        "risk": 0.339623,
+        "cost": 141
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 10,
+        "review": 13,
+        "routed": 55,
+        "coverage": 0.808824,
+        "risk": 0.545455,
+        "cost": 206
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 125
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 252
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 11,
+        "routed": 51,
+        "coverage": 0.822581,
+        "risk": 0.313725,
+        "cost": 135
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 224
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 38,
+        "wrong": 2,
+        "unsupported": 10,
+        "review": 12,
+        "routed": 50,
+        "coverage": 0.806452,
+        "risk": 0.24,
+        "cost": 114
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 12,
+        "review": 17,
+        "routed": 51,
+        "coverage": 0.75,
+        "risk": 0.568627,
+        "cost": 215
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.1803708,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 33,
+        "wrong": 5,
+        "unsupported": 10,
+        "review": 14,
+        "routed": 48,
+        "coverage": 0.774194,
+        "risk": 0.3125,
+        "cost": 133
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 18,
+        "unsupported": 8,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.530612,
+        "cost": 192
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 36,
+        "wrong": 2,
+        "unsupported": 9,
+        "review": 15,
+        "routed": 47,
+        "coverage": 0.758065,
+        "risk": 0.234043,
+        "cost": 112
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 10,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.55102,
+        "cost": 203
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 6,
+        "unsupported": 6,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.272727,
+        "cost": 114
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 10,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.571429,
+        "cost": 208
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 36,
+        "wrong": 0,
+        "unsupported": 8,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.181818,
+        "cost": 100
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 10,
+        "review": 23,
+        "routed": 45,
+        "coverage": 0.661765,
+        "risk": 0.533333,
+        "cost": 196
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 4,
+        "unsupported": 6,
+        "review": 20,
+        "routed": 42,
+        "coverage": 0.677419,
+        "risk": 0.238095,
+        "cost": 108
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 8,
+        "review": 21,
+        "routed": 47,
+        "coverage": 0.691176,
+        "risk": 0.553191,
+        "cost": 196
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.20297788,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 0,
+        "unsupported": 6,
+        "review": 21,
+        "routed": 41,
+        "coverage": 0.66129,
+        "risk": 0.146341,
+        "cost": 90
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 172
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 3,
+        "unsupported": 5,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.210526,
+        "cost": 103
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 178
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 34,
+        "wrong": 0,
+        "unsupported": 4,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.105263,
+        "cost": 80
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 28,
+        "routed": 40,
+        "coverage": 0.588235,
+        "risk": 0.5,
+        "cost": 174
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0328541
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 4,
+        "review": 26,
+        "routed": 36,
+        "coverage": 0.580645,
+        "risk": 0.166667,
+        "cost": 94
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 178
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.04570746
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 0,
+        "unsupported": 3,
+        "review": 27,
+        "routed": 35,
+        "coverage": 0.564516,
+        "risk": 0.085714,
+        "cost": 78
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 12,
+        "unsupported": 5,
+        "review": 31,
+        "routed": 37,
+        "coverage": 0.544118,
+        "risk": 0.459459,
+        "cost": 162
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 70
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 166
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.07845133
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 0,
+        "unsupported": 2,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 76
+      },
+      "test": {
+        "correct": 18,
+        "wrong": 6,
+        "unsupported": 0,
+        "review": 44,
+        "routed": 24,
+        "coverage": 0.352941,
+        "risk": 0.25,
+        "cost": 118
+      },
+      "excess_reviews": 10
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 5
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 2,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 66
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 142
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 2,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 68
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 140
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 154
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 234
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 131
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 259
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.14248093,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 7,
+        "unsupported": 11,
+        "review": 9,
+        "routed": 53,
+        "coverage": 0.854839,
+        "risk": 0.339623,
+        "cost": 150
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 10,
+        "review": 13,
+        "routed": 55,
+        "coverage": 0.808824,
+        "risk": 0.545455,
+        "cost": 219
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 131
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 259
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 11,
+        "routed": 51,
+        "coverage": 0.822581,
+        "risk": 0.313725,
+        "cost": 146
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 234
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 38,
+        "wrong": 2,
+        "unsupported": 10,
+        "review": 12,
+        "routed": 50,
+        "coverage": 0.806452,
+        "risk": 0.24,
+        "cost": 126
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 12,
+        "review": 17,
+        "routed": 51,
+        "coverage": 0.75,
+        "risk": 0.568627,
+        "cost": 232
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 11,
+        "routed": 51,
+        "coverage": 0.822581,
+        "risk": 0.313725,
+        "cost": 146
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 234
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.01826961
+      },
+      "validation": {
+        "correct": 38,
+        "wrong": 2,
+        "unsupported": 10,
+        "review": 12,
+        "routed": 50,
+        "coverage": 0.806452,
+        "risk": 0.24,
+        "cost": 126
+      },
+      "test": {
+        "correct": 22,
+        "wrong": 17,
+        "unsupported": 12,
+        "review": 17,
+        "routed": 51,
+        "coverage": 0.75,
+        "risk": 0.568627,
+        "cost": 232
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 6,
+        "unsupported": 6,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.272727,
+        "cost": 132
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 10,
+        "review": 19,
+        "routed": 49,
+        "coverage": 0.720588,
+        "risk": 0.571429,
+        "cost": 227
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 36,
+        "wrong": 0,
+        "unsupported": 8,
+        "review": 18,
+        "routed": 44,
+        "coverage": 0.709677,
+        "risk": 0.181818,
+        "cost": 118
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 10,
+        "review": 23,
+        "routed": 45,
+        "coverage": 0.661765,
+        "risk": 0.533333,
+        "cost": 219
+      },
+      "excess_reviews": 3
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.01421463
+      },
+      "validation": {
+        "correct": 32,
+        "wrong": 4,
+        "unsupported": 6,
+        "review": 20,
+        "routed": 42,
+        "coverage": 0.677419,
+        "risk": 0.238095,
+        "cost": 128
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 18,
+        "unsupported": 8,
+        "review": 21,
+        "routed": 47,
+        "coverage": 0.691176,
+        "risk": 0.553191,
+        "cost": 217
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.20297788,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 35,
+        "wrong": 0,
+        "unsupported": 6,
+        "review": 21,
+        "routed": 41,
+        "coverage": 0.66129,
+        "risk": 0.146341,
+        "cost": 111
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 199
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 3,
+        "unsupported": 5,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.210526,
+        "cost": 127
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 203
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 34,
+        "wrong": 0,
+        "unsupported": 4,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.105263,
+        "cost": 104
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 28,
+        "routed": 40,
+        "coverage": 0.588235,
+        "risk": 0.5,
+        "cost": 202
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.0328541
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 4,
+        "review": 26,
+        "routed": 36,
+        "coverage": 0.580645,
+        "risk": 0.166667,
+        "cost": 120
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 6,
+        "review": 25,
+        "routed": 43,
+        "coverage": 0.632353,
+        "risk": 0.511628,
+        "cost": 203
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 34,
+        "wrong": 0,
+        "unsupported": 4,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.105263,
+        "cost": 104
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 28,
+        "routed": 40,
+        "coverage": 0.588235,
+        "risk": 0.5,
+        "cost": 202
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 100
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 193
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.21654606,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 34,
+        "wrong": 0,
+        "unsupported": 4,
+        "review": 24,
+        "routed": 38,
+        "coverage": 0.612903,
+        "risk": 0.105263,
+        "cost": 104
+      },
+      "test": {
+        "correct": 20,
+        "wrong": 14,
+        "unsupported": 6,
+        "review": 28,
+        "routed": 40,
+        "coverage": 0.588235,
+        "risk": 0.5,
+        "cost": 202
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 5
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 2
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 3,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.05017608
+      },
+      "validation": {
+        "correct": 29,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 33,
+        "routed": 29,
+        "coverage": 0.467742,
+        "risk": 0.0,
+        "cost": 99
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 14,
+        "unsupported": 1,
+        "review": 32,
+        "routed": 36,
+        "coverage": 0.529412,
+        "risk": 0.416667,
+        "cost": 174
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 3,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.2494191,
+        "min_margin": 0.02735168
+      },
+      "validation": {
+        "correct": 28,
+        "wrong": 0,
+        "unsupported": 0,
+        "review": 34,
+        "routed": 28,
+        "coverage": 0.451613,
+        "risk": 0.0,
+        "cost": 102
+      },
+      "test": {
+        "correct": 16,
+        "wrong": 8,
+        "unsupported": 2,
+        "review": 42,
+        "routed": 26,
+        "coverage": 0.382353,
+        "risk": 0.384615,
+        "cost": 182
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 4
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "over_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 1
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.00943651
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 7,
+        "unsupported": 13,
+        "review": 5,
+        "routed": 57,
+        "coverage": 0.919355,
+        "risk": 0.350877,
+        "cost": 164
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 20,
+        "unsupported": 13,
+        "review": 10,
+        "routed": 58,
+        "coverage": 0.852941,
+        "risk": 0.568966,
+        "cost": 254
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 5,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.19140016,
+        "min_margin": 0.04004491
+      },
+      "validation": {
+        "correct": 30,
+        "wrong": 2,
+        "unsupported": 0,
+        "review": 30,
+        "routed": 32,
+        "coverage": 0.516129,
+        "risk": 0.0625,
+        "cost": 160
+      },
+      "test": {
+        "correct": 21,
+        "wrong": 16,
+        "unsupported": 4,
+        "review": 27,
+        "routed": 41,
+        "coverage": 0.602941,
+        "risk": 0.487805,
+        "cost": 247
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 5,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.15747345,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 40,
+        "wrong": 5,
+        "unsupported": 11,
+        "review": 6,
+        "routed": 56,
+        "coverage": 0.903226,
+        "risk": 0.285714,
+        "cost": 143
+      },
+      "test": {
+        "correct": 23,
+        "wrong": 22,
+        "unsupported": 16,
+        "review": 7,
+        "routed": 61,
+        "coverage": 0.897059,
+        "risk": 0.622951,
+        "cost": 273
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 0,
+      "validation_slots": 0,
+      "test_slots": 0,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 5,
+      "validation_slots": 3,
+      "test_slots": 3,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 10,
+      "validation_slots": 6,
+      "test_slots": 6,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 15,
+      "validation_slots": 9,
+      "test_slots": 10,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 20,
+      "validation_slots": 12,
+      "test_slots": 13,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 25,
+      "validation_slots": 15,
+      "test_slots": 17,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 30,
+      "validation_slots": 18,
+      "test_slots": 20,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 35,
+      "validation_slots": 21,
+      "test_slots": 23,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 40,
+      "validation_slots": 24,
+      "test_slots": 27,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 45,
+      "validation_slots": 27,
+      "test_slots": 30,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 50,
+      "validation_slots": 31,
+      "test_slots": 34,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 55,
+      "validation_slots": 34,
+      "test_slots": 37,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 60,
+      "validation_slots": 37,
+      "test_slots": 40,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 65,
+      "validation_slots": 40,
+      "test_slots": 44,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 70,
+      "validation_slots": 43,
+      "test_slots": 47,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 75,
+      "validation_slots": 46,
+      "test_slots": 51,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 80,
+      "validation_slots": 49,
+      "test_slots": 54,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 85,
+      "validation_slots": 52,
+      "test_slots": 57,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 90,
+      "validation_slots": 55,
+      "test_slots": 61,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 95,
+      "validation_slots": 58,
+      "test_slots": 64,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "word_gated",
+      "price": 8,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 37,
+        "wrong": 10,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.403226,
+        "cost": 170
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    },
+    {
+      "model": "hybrid_gated",
+      "price": 8,
+      "cap_pct": 100,
+      "validation_slots": 62,
+      "test_slots": 68,
+      "status": "within_budget",
+      "gate": {
+        "min_similarity": 0.0,
+        "min_margin": 0.0
+      },
+      "validation": {
+        "correct": 42,
+        "wrong": 5,
+        "unsupported": 15,
+        "review": 0,
+        "routed": 62,
+        "coverage": 1.0,
+        "risk": 0.322581,
+        "cost": 145
+      },
+      "test": {
+        "correct": 25,
+        "wrong": 22,
+        "unsupported": 21,
+        "review": 0,
+        "routed": 68,
+        "coverage": 1.0,
+        "risk": 0.632353,
+        "cost": 278
+      },
+      "excess_reviews": 0
+    }
+  ]
+}

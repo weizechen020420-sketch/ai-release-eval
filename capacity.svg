@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 454" role="img" aria-labelledby="title desc">
+<title id="title">Selective routing under limited review capacity</title>
+<desc id="desc">Each point is a frozen gate evaluated on the test set. Manual work can exceed the budget even when the validation gate meets it.</desc>
+<rect width="960" height="454" rx="16" fill="#f5f8fc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="42" text-anchor="start" font-size="27" font-weight="700" fill="#172e46">Will the review queue fit?</text>
+<text x="32" y="72" text-anchor="start" font-size="16" font-weight="400" fill="#486177">68 synthetic test tickets   /   1 point per review</text>
+<circle cx="685" cy="43" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word</title></circle>
+<text x="700" y="49" text-anchor="start" font-size="17" font-weight="700" fill="#275fba">Word</text>
+<path d="M803 37 l6 6 -6 6 -6 -6 Z" fill="#b54c17"><title>Hybrid</title></path>
+<text x="818" y="49" text-anchor="start" font-size="17" font-weight="700" fill="#b54c17">Hybrid</text>
+<text x="32" y="113" text-anchor="start" font-size="17" font-weight="700" fill="#172e46">Error rate among automatic routes</text>
+<path d="M82 362.0 H470" stroke="#cdd9e5"/>
+<text x="72" y="367.0" text-anchor="end" font-size="14" font-weight="400" fill="#486177">0%</text>
+<path d="M82 306.0 H470" stroke="#cdd9e5"/>
+<text x="72" y="311.0" text-anchor="end" font-size="14" font-weight="400" fill="#486177">20%</text>
+<path d="M82 250.0 H470" stroke="#cdd9e5"/>
+<text x="72" y="255.0" text-anchor="end" font-size="14" font-weight="400" fill="#486177">40%</text>
+<path d="M82 194.0 H470" stroke="#cdd9e5"/>
+<text x="72" y="199.0" text-anchor="end" font-size="14" font-weight="400" fill="#486177">60%</text>
+<path d="M82 138.0 H470" stroke="#cdd9e5"/>
+<text x="72" y="143.0" text-anchor="end" font-size="14" font-weight="400" fill="#486177">80%</text>
+<text x="82.0" y="386" text-anchor="middle" font-size="14" font-weight="400" fill="#486177">0%</text>
+<text x="179.0" y="386" text-anchor="middle" font-size="14" font-weight="400" fill="#486177">25%</text>
+<text x="276.0" y="386" text-anchor="middle" font-size="14" font-weight="400" fill="#486177">50%</text>
+<text x="373.0" y="386" text-anchor="middle" font-size="14" font-weight="400" fill="#486177">75%</text>
+<text x="470.0" y="386" text-anchor="middle" font-size="14" font-weight="400" fill="#486177">100%</text>
+<text x="276" y="418" text-anchor="middle" font-size="16" font-weight="400" fill="#172e46">Share routed automatically</text>
+<circle cx="470.0" cy="184.94" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 100.0% routed, 63.2% wrong</title></circle>
+<path d="M470.0 180.44 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 100.0% routed, 63.2% wrong</title></path>
+<circle cx="412.94" cy="202.69" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 85.3% routed, 56.9% wrong</title></circle>
+<path d="M430.06 183.07 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 89.7% routed, 62.3% wrong</title></path>
+<circle cx="395.82" cy="209.27" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 80.9% routed, 54.5% wrong</title></circle>
+<path d="M373.0 198.28 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 75.0% routed, 56.9% wrong</title></path>
+<circle cx="361.59" cy="213.43" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 72.1% routed, 53.1% wrong</title></circle>
+<path d="M361.59 203.21 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 72.1% routed, 55.1% wrong</title></path>
+<circle cx="361.59" cy="202.0" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 72.1% routed, 57.1% wrong</title></circle>
+<path d="M338.76 208.17 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 66.2% routed, 53.3% wrong</title></path>
+<circle cx="350.18" cy="207.11" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 69.1% routed, 55.3% wrong</title></circle>
+<path d="M315.94 220.91 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 60.3% routed, 48.8% wrong</title></path>
+<circle cx="327.35" cy="218.74" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 63.2% routed, 51.2% wrong</title></circle>
+<path d="M310.24 217.5 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 58.8% routed, 50.0% wrong</title></path>
+<path d="M293.12 228.85 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 54.4% routed, 45.9% wrong</title></path>
+<circle cx="315.94" cy="225.41" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 60.3% routed, 48.8% wrong</title></circle>
+<path d="M218.94 287.5 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 35.3% routed, 25.0% wrong</title></path>
+<circle cx="287.41" cy="245.33" r="6" fill="none" stroke="#275fba" stroke-width="2.5"><title>Word · 52.9% routed, 41.7% wrong</title></circle>
+<path d="M230.35 249.81 l4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#b54c17"><title>Hybrid · 38.2% routed, 38.5% wrong</title></path>
+<rect x="515" y="95" width="418" height="336" rx="13" fill="white"/>
+<text x="541" y="128" text-anchor="start" font-size="20" font-weight="700" fill="#172e46">At a 45% review budget</text>
+<text x="541" y="156" text-anchor="start" font-size="16" font-weight="400" fill="#486177">Capacity on test · 30 reviews</text>
+<text x="541" y="198" text-anchor="start" font-size="18" font-weight="700" fill="#275fba">Word</text>
+<text x="907" y="198" text-anchor="end" font-size="17" font-weight="700" fill="#172e46">25 reviews</text>
+<rect x="541" y="212" width="366" height="14" rx="3" fill="#e7edf5"/>
+<rect x="541" y="212" width="134.56" height="14" rx="3" fill="#275fba"/>
+<path d="M702.47 205 v29" stroke="#172e46" stroke-width="2"/>
+<text x="541" y="257" text-anchor="start" font-size="16" font-weight="400" fill="#486177">22 errors / 43 routed</text>
+<text x="907" y="257" text-anchor="end" font-size="16" font-weight="700" fill="#172e46">153 points</text>
+<text x="541" y="316" text-anchor="start" font-size="18" font-weight="700" fill="#b54c17">Hybrid</text>
+<text x="907" y="316" text-anchor="end" font-size="17" font-weight="700" fill="#172e46">31 reviews   (+1 over)</text>
+<rect x="541" y="330" width="366" height="14" rx="3" fill="#e7edf5"/>
+<rect x="541" y="330" width="166.85" height="14" rx="3" fill="#b54c17"/>
+<path d="M702.47 323 v29" stroke="#172e46" stroke-width="2"/>
+<text x="541" y="375" text-anchor="start" font-size="16" font-weight="400" fill="#486177">17 errors / 37 routed</text>
+<text x="907" y="375" text-anchor="end" font-size="16" font-weight="700" fill="#172e46">131 points</text>
+</g></svg>
