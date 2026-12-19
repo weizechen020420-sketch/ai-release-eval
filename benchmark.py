@@ -9,6 +9,7 @@ import math
 from pathlib import Path
 import random
 
+from release_review import require_distinct_paths
 from benchmark_data import OOS, SPLITS, clinc_benchmark, normalized, offline_fixture, words
 
 
@@ -382,6 +383,10 @@ def main():
         parser.error("--min-coverage must be between 0 and 1")
     if args.ticket is not None and args.decisions_csv:
         parser.error("--decisions-csv needs a benchmark run")
+    try:
+        require_distinct_paths(args.clinc_json, args.output, args.decisions_csv)
+    except (OSError, ValueError):
+        parser.error("dataset, JSON and paired CSV must use separate files")
     rows, source = clinc_benchmark(args.clinc_json) if args.clinc_json else offline_fixture()
     if args.ticket is None:
         report, paired_rows = evaluate_run(rows, source, args.min_coverage)

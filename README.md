@@ -2,7 +2,7 @@
 
 **An assistant reports 9 mA for the right ear. Why reject the answer?** The previous request was about the left ear. Both readings are 9 mA, but the second answer still cites the left record, `a1`. The tool returned `a2`. An answer-only comparison would pass both turns.
 
-[Read the bilingual brief](Review.pdf) · [Inspect the failing cases](Results.md) · [Open the raw traces](trace-cases.json)
+[Original bilingual brief · 50 tests](Review.pdf) · [Inspect the failing cases](Results.md) · [Open the raw traces](trace-cases.json)
 
 **Try the [interactive demo](Demo.html).** Download the HTML file and open it locally. Switch between Chinese and English, step through a timeout and retry, or change the routing limit from one to two new errors. The demo uses saved cases and recomputes decisions in your browser. It needs no account, package installation or network.
 
@@ -15,7 +15,7 @@ python3 verify.py > local-review.md
 diff -u Results.md local-review.md
 ```
 
-The verifier runs 50 tests and checks the routing, retrieval, summary, calibration and trace snapshots. The report should match [Results.md](Results.md). A reproducible experiment can still reject a release.
+The verifier runs 56 tests and checks the routing, retrieval, summary, calibration and trace snapshots. The report should match [Results.md](Results.md). A reproducible experiment can still reject a release.
 
 ## 1. Multi-turn tool calls
 
@@ -67,6 +67,20 @@ python3 release_review.py pairs.csv --max-new-errors-per-slice 2 --enforce
 ```
 
 The last command varies a single limit for sensitivity analysis. The verdict changes to PASS without improving the model.
+
+### Trace each ticket across the two policies
+
+[Rebuild the transition table](routing_audit.py) with `python3 -B routing_audit.py`, or supply a paired CSV with `python3 -B routing_audit.py pairs.csv`. The JSON lists the case IDs behind each cell and the reasons for each release decision. The benchmark exporter now rejects paths that would overwrite its input or one of its other outputs.
+
+| Word policy | Hybrid correct | Hybrid wrong | Hybrid review |
+| --- | ---: | ---: | ---: |
+| Correct | 20 | 0 | 1 |
+| Wrong | 0 | 14 | 8 |
+| Review | 0 | 3 | 22 |
+
+The six extra manual reviews cost six points. Five fewer wrong routes save 25 points. The resulting 19-point saving depends on the chosen costs.
+
+The [audit tests](test_routing_audit.py) keep all 68 decisions fixed while varying two limits. Only two of the nine combinations pass. Both allow two new errors per eligible category and at least six extra reviews. The default allows eight extra reviews and one new error, so the decision remains **HOLD**. These alternative budgets illustrate policy sensitivity. They provide no fresh evidence of model quality.
 
 ## 3. Evidence for bilingual support answers
 
