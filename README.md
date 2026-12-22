@@ -1,6 +1,8 @@
-# Agent tool calls and AI release evaluation
+# Ticket routing and tool-call evaluation
 
-**An assistant reports 9 mA for the right ear. Why reject the answer?** The previous request was about the left ear. Both readings are 9 mA, but the second answer still cites the left record, `a1`. The tool returned `a2`. An answer-only comparison would pass both turns.
+On 68 held-out support tickets, adding character trigrams to a word model cut routing errors from **22 to 17**. Six more tickets went to manual review. None of the eight errors the new policy avoided became a correct automatic route.
+
+The [release check](#2-ticket-routing) blocked the change. Two variants of a delivery complaint went to the duplicate-charge queue even though both said the charge was correct. The failure threshold for that group was one new error.
 
 [Original bilingual brief · 50 tests](Review.pdf) · [Inspect the failing cases](Results.md) · [Open the raw traces](trace-cases.json)
 
@@ -19,6 +21,8 @@ The verifier runs 68 tests and checks the routing, [review capacity](#how-many-r
 
 ## 1. Multi-turn tool calls
 
+The earbud examples share cases and checks with [Device Evidence Lab](https://github.com/weizechen020420-sketch/device-evidence-lab#readme). Here the focus is whether a tool call uses the correct record when the conversation changes sides.
+
 [The evaluator](trace_eval.py) replays 12 scripted traces with 18 turns and 20 calls against [source events](log-cases.json). It checks tool selection, run and ear arguments, recorded results, timeout handling, source IDs and the threshold decision. A reading equal to the limit passes. Missing readings require review.
 
 Six control traces pass. Six contain distinct, deliberate faults. [The report](trace-results.json) identifies the first failing turn in each one. These fixtures test the checker itself. They cannot estimate a live model’s failure rate.
@@ -34,8 +38,6 @@ A snapshot mismatch exits 2. For continuous integration, use the two reproductio
 
 ## 2. Ticket routing
 
-**Would you ship a classifier that makes five fewer mistakes?** I would hold this version. Two variants of a delivery complaint now go to the duplicate-charge queue. Both explicitly say the charge was correct.
-
 I trained two centroid classifiers on 92 tickets across eight intents. The first uses TF-IDF word features. The second mixes the word score with a 35% character-trigram score. Both can abstain. I chose score and margin thresholds on 62 validation tickets, then compared decisions on 68 held-out tickets from 37 scenario groups.
 
 | Held-out outcome | Word model | Hybrid | Change |
@@ -47,9 +49,9 @@ I trained two centroid classifiers on 92 tickets across eight intents. The first
 
 For this release decision, an incorrect route costs five points and a manual review costs one. At those weights the hybrid saves 19 points. It also automates one fewer ticket correctly. The 95% interval for the mean cost change spans -0.80 to +0.19 points per ticket after 2,000 resamples of scenario groups. The sign remains uncertain.
 
-**Where did the five fewer errors go?** Eight old errors became manual reviews. Three former reviews became errors, and one correct automatic route moved to review. None of the eight old mistakes became a correct automatic route. Each model uses its own calibrated thresholds, so this comparison measures two routing policies, not the effect of trigrams alone.
+**Changes by ticket.** Eight old errors became manual reviews. Three former reviews became errors, and one correct automatic route moved to review. None of the eight old mistakes became a correct automatic route. Each model uses its own calibrated thresholds, so this comparison measures two routing policies, not the effect of trigrams alone.
 
-**Why hold?** A category of at least five tickets may introduce at most one new misroute, even when it fixes others. The 16 tickets that mention more than one issue contain two new mistakes and two removed mistakes. Counting only net errors hides the regression. The two new mistakes are variants of one scenario, so I would collect fresh paraphrases before adjusting the threshold. A third new error falls in a four-ticket category below the size cutoff.
+**Release rule.** A category of at least five tickets may introduce at most one new misroute, even when it fixes others. The 16 tickets that mention more than one issue contain two new mistakes and two removed mistakes. Counting only net errors hides the regression. The two new mistakes are variants of one scenario, so I would collect fresh paraphrases before adjusting the threshold. A third new error falls in a four-ticket category below the size cutoff.
 
 See the [paired release policy](release_review.py) and the [model comparison](benchmark-results.json). The two reports use different reference models and weights.
 
