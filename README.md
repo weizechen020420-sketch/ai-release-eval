@@ -4,9 +4,9 @@ On 68 held-out support tickets, adding character trigrams to a word model cut ro
 
 The [release check](#2-ticket-routing) blocked the change. Two variants of a delivery complaint went to the duplicate-charge queue even though both said the charge was correct. The failure threshold for that group was one new error.
 
-[Original bilingual brief · 50 tests](Review.pdf) · [Inspect the failing cases](Results.md) · [Open the raw traces](trace-cases.json)
+[Original bilingual brief (PDF, 50-test version)](Review.pdf) · [Inspect the failing cases](Results.md) · [Open the raw traces](trace-cases.json)
 
-**Try the [interactive demo](Demo.html).** Download the HTML file and open it locally. Switch between Chinese and English, step through a timeout and retry, or change the routing limit from one to two new errors. The demo uses saved cases and recomputes decisions in your browser. It needs no account, package installation or network.
+**[Download the demo and source (ZIP)](https://github.com/weizechen020420-sketch/ai-release-eval/archive/refs/heads/main.zip).** Extract the archive and open `Demo.html` in a browser. Switch between Chinese and English, step through a timeout and retry, or change the routing limit from one to two new errors. The demo recomputes decisions offline using saved cases.
 
 The Python checks run offline with the Python standard library (3.10+). Requests, tool calls, manuals and device readings are synthetic.
 
